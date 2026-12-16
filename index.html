@@ -127,284 +127,314 @@
 
 <main>
 
-    <section>
-        <h2>Welcome</h2>
 
-        <p class="intro">
-            This page provides the lecture slides, animations, and Python
-            source code accompanying the lectures on numerical continuation
-            and bifurcation analysis of optimal control problems.
-        </p>
+<section>
+    <h2>Lecture Slides</h2>
 
-        <p>
-            The materials are intended to illustrate numerical methods
-            and computational techniques for exploring the structure
-            of optimal control problems.
-        </p>
-    </section>
+    <ul class="slides">
+        <li>
+            <a href="slides/ocmat_cont_lecture01.pdf">
+                Lecture 1 – PDF slides
+            </a>
+        </li>
+        <li>
+            <a href="slides/ocmat_cont_lecture02.pdf">
+                Lecture 2 – PDF slides
+            </a>
+        </li>
+        <li>
+            <a href="slides/ocmat_cont_lecture03.pdf">
+                Lecture 3 – PDF slides
+            </a>
+        </li>
+    </ul>
 
-    <section>
-        <h2>Lecture slides</h2>
+    <p class="note">
+        <strong>Note:</strong> The PDF slides contain links to the
+        animations in the <code>animation</code> folder. To use these
+        links locally, keep the <code>slides</code> and
+        <code>animation</code> folders together in the downloaded
+        repository. A PDF viewer that supports links to local files
+        is required.
+    </p>
+</section>
+<section>
+    <h2>Talks and Presentations</h2>
 
-        <ul class="slides">
-            <li>
-                <a href="slides/ocmat_cont_lecture01.pdf">
-                    Lecture 1 – PDF slides
-                </a>
-            </li>
-            <li>
-                <a href="slides/ocmat_cont_lecture02.pdf">
-                    Lecture 2 – PDF slides
-                </a>
-            </li>
-            <li>
-                <a href="slides/ocmat_cont_lecture03.pdf">
-                    Lecture 3 – PDF slides
-                </a>
-            </li>
-        </ul>
-    </section>
+    <ul class="pdf-list">
+        <li>
+            <a href="slides/ocmat_cont_talk.pdf">
+                Exploring the Structure of Optimal Control Problems:
+                Numerical Continuation and Bifurcation Analysis (PDF)
+            </a>
+        </li>
+    </ul>
 
-    <section>
-        <h2>Animations</h2>
+<section>
+    <h2>Animations</h2>
 
-        <p>
-            The following animations illustrate selected concepts,
-            numerical methods, and examples discussed in the lectures.
-            Click an animation to open the GIF separately.
-        </p>
+    <p>
+        The following animations illustrate selected concepts,
+        numerical methods, and applications discussed in the lectures.
+        Click an animation to open the GIF separately.
+    </p>
 
-        <h3>Optimal control and optimization</h3>
+    <h3>Optimal control and optimization</h3>
 
-        <div class="animation-grid">
+    <div class="animation-grid">
 
-            <div class="animation-item">
-                <h4>Static optimization</h4>
-                <a href="animation/static_optimization.gif">
-                    <img src="animation/static_optimization.gif"
-                         alt="Static optimization animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Local and global maxima</h4>
-                <a href="animation/local_vs_global_maximum.gif">
-                    <img src="animation/local_vs_global_maximum.gif"
-                         alt="Local versus global maximum"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Abnormal extremals</h4>
-                <a href="animation/Abnormal.gif">
-                    <img src="animation/Abnormal.gif"
-                         alt="Abnormal extremal animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Singular arcs</h4>
-                <a href="animation/singular_arc.gif">
-                    <img src="animation/singular_arc.gif"
-                         alt="Singular arc animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Climate change model</h4>
-                <a href="animation/Climate_Change_Cont.gif">
-                    <img src="animation/Climate_Change_Cont.gif"
-                         alt="Climate change continuation animation"
-                         loading="lazy">
-                </a>
-            </div>
-
+        <div class="animation-item">
+            <h4>Static optimization</h4>
+            <a href="animation/static_optimization.gif">
+                <img src="animation/static_optimization.gif"
+                     alt="Static optimization"
+                     loading="lazy">
+            </a>
         </div>
 
-        <h3>Continuation and bifurcation</h3>
-
-        <div class="animation-grid">
-
-            <div class="animation-item">
-                <h4>Fold and lifted continuation</h4>
-                <a href="animation/animate_fold_lift.gif">
-                    <img src="animation/animate_fold_lift.gif"
-                         alt="Fold continuation animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Pitchfork example</h4>
-                <a href="animation/paduaEx2.gif">
-                    <img src="animation/paduaEx2.gif"
-                         alt="Pitchfork example 2"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Continuation example</h4>
-                <a href="animation/paduaEx3.gif">
-                    <img src="animation/paduaEx3.gif"
-                         alt="Continuation example 3"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Heteroclinic connections</h4>
-                <a href="animation/HeteroclinicConnection.gif">
-                    <img src="animation/HeteroclinicConnection.gif"
-                         alt="Heteroclinic connection animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Detecting Skiba points</h4>
-                <a href="animation/DetectSkiba.gif">
-                    <img src="animation/DetectSkiba.gif"
-                         alt="Skiba point detection animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Two-state discontinuous continuation</h4>
-                <a href="animation/two_state_dist_continuation.gif">
-                    <img src="animation/two_state_dist_continuation.gif"
-                         alt="Two-state discontinuous continuation"
-                         loading="lazy">
-                </a>
-            </div>
-
+        <div class="animation-item">
+            <h4>Local and global maxima</h4>
+            <a href="animation/local_vs_global_maximum.gif">
+                <img src="animation/local_vs_global_maximum.gif"
+                     alt="Local versus global maximum"
+                     loading="lazy">
+            </a>
         </div>
 
-        <h3>Numerical methods and collocation</h3>
-
-        <div class="animation-grid">
-
-            <div class="animation-item">
-                <h4>Hermite collocation</h4>
-                <a href="animation/hermite_collocation.gif">
-                    <img src="animation/hermite_collocation.gif"
-                         alt="Hermite collocation animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Hermite coefficients</h4>
-                <a href="animation/hermite_coefficient_animation.gif">
-                    <img src="animation/hermite_coefficient_animation.gif"
-                         alt="Hermite coefficient animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Hermite mesh refinement</h4>
-                <a href="animation/hermite_refinement_animation.gif">
-                    <img src="animation/hermite_refinement_animation.gif"
-                         alt="Hermite refinement animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Complete BVP continuation example</h4>
-                <a href="animation/complete_example_continuation.gif">
-                    <img src="animation/complete_example_continuation.gif"
-                         alt="Complete BVP continuation example"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Constructing a phase portrait</h4>
-                <a href="animation/ConstructPhasePortrait.gif">
-                    <img src="animation/ConstructPhasePortrait.gif"
-                         alt="Phase portrait construction"
-                         loading="lazy">
-                </a>
-            </div>
-
+        <div class="animation-item">
+            <h4>Abnormal extremals</h4>
+            <a href="animation/Abnormal.gif">
+                <img src="animation/Abnormal.gif"
+                     alt="Abnormal extremals"
+                     loading="lazy">
+            </a>
         </div>
 
-        <h3>Applications and examples</h3>
-
-        <div class="animation-grid">
-
-            <div class="animation-item">
-                <h4>Cassini curve</h4>
-                <a href="animation/disturbed_cassini.gif">
-                    <img src="animation/disturbed_cassini.gif"
-                         alt="Disturbed Cassini curve"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Exercise 2</h4>
-                <a href="animation/exercise_2.gif">
-                    <img src="animation/exercise_2.gif"
-                         alt="Exercise 2 animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Exercise 3</h4>
-                <a href="animation/exercise_3.gif">
-                    <img src="animation/exercise_3.gif"
-                         alt="Exercise 3 animation"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>One-dimensional fishery model</h4>
-                <a href="animation/fishery1D.gif">
-                    <img src="animation/fishery1D.gif"
-                         alt="One-dimensional fishery model"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>One-dimensional fishery model – phase space</h4>
-                <a href="animation/fishery1DSP.gif">
-                    <img src="animation/fishery1DSP.gif"
-                         alt="One-dimensional fishery phase space"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Two-dimensional fishery model – phase space</h4>
-                <a href="animation/fishery2DSP.gif">
-                    <img src="animation/fishery2DSP.gif"
-                         alt="Two-dimensional fishery phase space"
-                         loading="lazy">
-                </a>
-            </div>
-
-            <div class="animation-item">
-                <h4>Two-state continuation</h4>
-                <a href="animation/two_state_dist_continuation.gif">
-                    <img src="animation/two_state_dist_continuation.gif"
-                         alt="Two-state continuation"
-                         loading="lazy">
-                </a>
-            </div>
-
+        <div class="animation-item">
+            <h4>Singular arcs</h4>
+            <a href="animation/singular_arc.gif">
+                <img src="animation/singular_arc.gif"
+                     alt="Singular arcs"
+                     loading="lazy">
+            </a>
         </div>
-    </section>
+
+        <div class="animation-item">
+            <h4>Exercise 2</h4>
+            <a href="animation/exercise_2.gif">
+                <img src="animation/exercise_2.gif"
+                     alt="Exercise 2"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Exercise 3</h4>
+            <a href="animation/exercise_3.gif">
+                <img src="animation/exercise_3.gif"
+                     alt="Exercise 3"
+                     loading="lazy">
+            </a>
+        </div>
+
+    </div>
+
+    <h3>Continuation and bifurcation</h3>
+
+    <div class="animation-grid">
+
+        <div class="animation-item">
+            <h4>Fold and lifted continuation</h4>
+            <a href="animation/animate_fold_lift.gif">
+                <img src="animation/animate_fold_lift.gif"
+                     alt="Fold and lifted continuation"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Climate change model</h4>
+            <a href="animation/Climate_Change_Cont.gif">
+                <img src="animation/Climate_Change_Cont.gif"
+                     alt="Climate change continuation"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Pitchfork example</h4>
+            <a href="animation/paduaEx2.gif">
+                <img src="animation/paduaEx2.gif"
+                     alt="Pitchfork example"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Continuation example</h4>
+            <a href="animation/paduaEx3.gif">
+                <img src="animation/paduaEx3.gif"
+                     alt="Continuation example"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Heteroclinic connections</h4>
+            <a href="animation/HeteroclinicConnection.gif">
+                <img src="animation/HeteroclinicConnection.gif"
+                     alt="Heteroclinic connections"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Detection of Skiba points</h4>
+            <a href="animation/DetectSkiba.gif">
+                <img src="animation/DetectSkiba.gif"
+                     alt="Detection of Skiba points"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Two-state discontinuous continuation</h4>
+            <a href="animation/two_state_dist_continuation.gif">
+                <img src="animation/two_state_dist_continuation.gif"
+                     alt="Two-state discontinuous continuation"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>COVID-19 bifurcation</h4>
+            <a href="animation/Covid19_Bifurcation_f_M.gif">
+                <img src="animation/Covid19_Bifurcation_f_M.gif"
+                     alt="COVID-19 bifurcation"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>COVID-19 immunization continuation</h4>
+            <a href="animation/CovidImmunCont_M.gif">
+                <img src="animation/CovidImmunCont_M.gif"
+                     alt="COVID-19 immunization continuation"
+                     loading="lazy">
+            </a>
+        </div>
+
+    </div>
+
+    <h3>Numerical methods and collocation</h3>
+
+    <div class="animation-grid">
+
+        <div class="animation-item">
+            <h4>Hermite collocation</h4>
+            <a href="animation/hermite_collocation.gif">
+                <img src="animation/hermite_collocation.gif"
+                     alt="Hermite collocation"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Hermite coefficients</h4>
+            <a href="animation/hermite_coefficient_animation.gif">
+                <img src="animation/hermite_coefficient_animation.gif"
+                     alt="Hermite coefficients"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Hermite mesh refinement</h4>
+            <a href="animation/hermite_refinement_animation.gif">
+                <img src="animation/hermite_refinement_animation.gif"
+                     alt="Hermite mesh refinement"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Complete BVP continuation example</h4>
+            <a href="animation/complete_example_continuation.gif">
+                <img src="animation/complete_example_continuation.gif"
+                     alt="Complete BVP continuation example"
+                     loading="lazy">
+            </a>
+        </div>
+
+    </div>
+
+    <h3>Phase portraits and dynamical systems</h3>
+
+    <div class="animation-grid">
+
+        <div class="animation-item">
+            <h4>Constructing a phase portrait</h4>
+            <a href="animation/ConstructPhasePortrait.gif">
+                <img src="animation/ConstructPhasePortrait.gif"
+                     alt="Construction of a phase portrait"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Disturbed Cassini curve</h4>
+            <a href="animation/disturbed_cassini.gif">
+                <img src="animation/disturbed_cassini.gif"
+                     alt="Disturbed Cassini curve"
+                     loading="lazy">
+            </a>
+        </div>
+
+    </div>
+
+    <h3>Applications: Fishery models</h3>
+
+    <div class="animation-grid">
+
+        <div class="animation-item">
+            <h4>One-dimensional fishery model</h4>
+            <a href="animation/fishery1D.gif">
+                <img src="animation/fishery1D.gif"
+                     alt="One-dimensional fishery model"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>One-dimensional fishery model: phase space</h4>
+            <a href="animation/fishery1DSP.gif">
+                <img src="animation/fishery1DSP.gif"
+                     alt="One-dimensional fishery model in phase space"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Two-dimensional fishery model</h4>
+            <a href="animation/fishery2DPP.gif">
+                <img src="animation/fishery2DPP.gif"
+                     alt="Two-dimensional fishery model"
+                     loading="lazy">
+            </a>
+        </div>
+
+        <div class="animation-item">
+            <h4>Two-dimensional fishery model: phase space</h4>
+            <a href="animation/fishery2DSP.gif">
+                <img src="animation/fishery2DSP.gif"
+                     alt="Two-dimensional fishery model in phase space"
+                     loading="lazy">
+            </a>
+        </div>
+
+    </div>
+
+</section>
 
     <section>
         <h2>Python source code</h2>
