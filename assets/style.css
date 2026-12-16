@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 0 25px;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    border-bottom: 2px solid #18395b;
+    padding-bottom: 20px;
+}
+
+h1, h2 {
+    color: #18395b;
+}
+
+section {
+    margin-top: 40px;
+}
+
+section img,
+section video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+}
+
+a {
+    color: #1769aa;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 60px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    color: #777;
+}

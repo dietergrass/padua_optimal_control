@@ -1,0 +1,469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exploring the Structure of Optimal Control Problems</title>
+
+    <link rel="stylesheet" href="assets/style.css">
+
+    <style>
+        body {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 2rem;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #252525;
+            background: #ffffff;
+        }
+
+        header {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #dddddd;
+        }
+
+        h1 {
+            line-height: 1.25;
+            color: #17365d;
+        }
+
+        h2 {
+            margin-top: 2.5rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid #cccccc;
+            color: #17365d;
+        }
+
+        h3 {
+            margin-top: 1.8rem;
+            color: #345678;
+        }
+
+        a {
+            color: #145a9e;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            font-size: 1.08rem;
+            max-width: 900px;
+        }
+
+        .slides li,
+        .source-list li {
+            margin: 0.35rem 0;
+        }
+
+        .animation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .animation-item {
+            padding: 1rem;
+            border: 1px solid #dddddd;
+            border-radius: 6px;
+            background: #fafafa;
+        }
+
+        .animation-item h4 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1rem;
+        }
+
+        .animation-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            margin-top: 0.6rem;
+            border: 1px solid #dddddd;
+        }
+
+        .description {
+            margin: 0.3rem 0;
+            color: #555555;
+            font-size: 0.92rem;
+        }
+
+        .note {
+            padding: 0.8rem 1rem;
+            border-left: 4px solid #8aa6c1;
+            background: #f3f6f9;
+        }
+
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #dddddd;
+            color: #666666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Exploring the Structure of Optimal Control Problems</h1>
+    <p><strong>Numerical Continuation and Bifurcation Analysis</strong></p>
+    <p>Lecture materials – Padua 2026</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Welcome</h2>
+
+        <p class="intro">
+            This page provides the lecture slides, animations, and Python
+            source code accompanying the lectures on numerical continuation
+            and bifurcation analysis of optimal control problems.
+        </p>
+
+        <p>
+            The materials are intended to illustrate numerical methods
+            and computational techniques for exploring the structure
+            of optimal control problems.
+        </p>
+    </section>
+
+    <section>
+        <h2>Lecture slides</h2>
+
+        <ul class="slides">
+            <li>
+                <a href="slides/ocmat_cont_lecture01.pdf">
+                    Lecture 1 – PDF slides
+                </a>
+            </li>
+            <li>
+                <a href="slides/ocmat_cont_lecture02.pdf">
+                    Lecture 2 – PDF slides
+                </a>
+            </li>
+            <li>
+                <a href="slides/ocmat_cont_lecture03.pdf">
+                    Lecture 3 – PDF slides
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Animations</h2>
+
+        <p>
+            The following animations illustrate selected concepts,
+            numerical methods, and examples discussed in the lectures.
+            Click an animation to open the GIF separately.
+        </p>
+
+        <h3>Optimal control and optimization</h3>
+
+        <div class="animation-grid">
+
+            <div class="animation-item">
+                <h4>Static optimization</h4>
+                <a href="animation/static_optimization.gif">
+                    <img src="animation/static_optimization.gif"
+                         alt="Static optimization animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Local and global maxima</h4>
+                <a href="animation/local_vs_global_maximum.gif">
+                    <img src="animation/local_vs_global_maximum.gif"
+                         alt="Local versus global maximum"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Abnormal extremals</h4>
+                <a href="animation/Abnormal.gif">
+                    <img src="animation/Abnormal.gif"
+                         alt="Abnormal extremal animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Singular arcs</h4>
+                <a href="animation/singular_arc.gif">
+                    <img src="animation/singular_arc.gif"
+                         alt="Singular arc animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Climate change model</h4>
+                <a href="animation/Climate_Change_Cont.gif">
+                    <img src="animation/Climate_Change_Cont.gif"
+                         alt="Climate change continuation animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+        </div>
+
+        <h3>Continuation and bifurcation</h3>
+
+        <div class="animation-grid">
+
+            <div class="animation-item">
+                <h4>Fold and lifted continuation</h4>
+                <a href="animation/animate_fold_lift.gif">
+                    <img src="animation/animate_fold_lift.gif"
+                         alt="Fold continuation animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Pitchfork example</h4>
+                <a href="animation/paduaEx2.gif">
+                    <img src="animation/paduaEx2.gif"
+                         alt="Pitchfork example 2"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Continuation example</h4>
+                <a href="animation/paduaEx3.gif">
+                    <img src="animation/paduaEx3.gif"
+                         alt="Continuation example 3"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Heteroclinic connections</h4>
+                <a href="animation/HeteroclinicConnection.gif">
+                    <img src="animation/HeteroclinicConnection.gif"
+                         alt="Heteroclinic connection animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Detecting Skiba points</h4>
+                <a href="animation/DetectSkiba.gif">
+                    <img src="animation/DetectSkiba.gif"
+                         alt="Skiba point detection animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Two-state discontinuous continuation</h4>
+                <a href="animation/two_state_dist_continuation.gif">
+                    <img src="animation/two_state_dist_continuation.gif"
+                         alt="Two-state discontinuous continuation"
+                         loading="lazy">
+                </a>
+            </div>
+
+        </div>
+
+        <h3>Numerical methods and collocation</h3>
+
+        <div class="animation-grid">
+
+            <div class="animation-item">
+                <h4>Hermite collocation</h4>
+                <a href="animation/hermite_collocation.gif">
+                    <img src="animation/hermite_collocation.gif"
+                         alt="Hermite collocation animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Hermite coefficients</h4>
+                <a href="animation/hermite_coefficient_animation.gif">
+                    <img src="animation/hermite_coefficient_animation.gif"
+                         alt="Hermite coefficient animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Hermite mesh refinement</h4>
+                <a href="animation/hermite_refinement_animation.gif">
+                    <img src="animation/hermite_refinement_animation.gif"
+                         alt="Hermite refinement animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Complete BVP continuation example</h4>
+                <a href="animation/complete_example_continuation.gif">
+                    <img src="animation/complete_example_continuation.gif"
+                         alt="Complete BVP continuation example"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Constructing a phase portrait</h4>
+                <a href="animation/ConstructPhasePortrait.gif">
+                    <img src="animation/ConstructPhasePortrait.gif"
+                         alt="Phase portrait construction"
+                         loading="lazy">
+                </a>
+            </div>
+
+        </div>
+
+        <h3>Applications and examples</h3>
+
+        <div class="animation-grid">
+
+            <div class="animation-item">
+                <h4>Cassini curve</h4>
+                <a href="animation/disturbed_cassini.gif">
+                    <img src="animation/disturbed_cassini.gif"
+                         alt="Disturbed Cassini curve"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Exercise 2</h4>
+                <a href="animation/exercise_2.gif">
+                    <img src="animation/exercise_2.gif"
+                         alt="Exercise 2 animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Exercise 3</h4>
+                <a href="animation/exercise_3.gif">
+                    <img src="animation/exercise_3.gif"
+                         alt="Exercise 3 animation"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>One-dimensional fishery model</h4>
+                <a href="animation/fishery1D.gif">
+                    <img src="animation/fishery1D.gif"
+                         alt="One-dimensional fishery model"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>One-dimensional fishery model – phase space</h4>
+                <a href="animation/fishery1DSP.gif">
+                    <img src="animation/fishery1DSP.gif"
+                         alt="One-dimensional fishery phase space"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Two-dimensional fishery model – phase space</h4>
+                <a href="animation/fishery2DSP.gif">
+                    <img src="animation/fishery2DSP.gif"
+                         alt="Two-dimensional fishery phase space"
+                         loading="lazy">
+                </a>
+            </div>
+
+            <div class="animation-item">
+                <h4>Two-state continuation</h4>
+                <a href="animation/two_state_dist_continuation.gif">
+                    <img src="animation/two_state_dist_continuation.gif"
+                         alt="Two-state continuation"
+                         loading="lazy">
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Python source code</h2>
+
+        <p>
+            The Python files can be downloaded individually.
+            The BVP implementation is provided in a separate subfolder.
+        </p>
+
+        <h3>Continuation and optimization</h3>
+
+        <ul class="source-list">
+            <li><a href="code/animate_fold.py">animate_fold.py</a></li>
+            <li><a href="code/animate_hermite.py">animate_hermite.py</a></li>
+            <li><a href="code/bvp_locate.py">bvp_locate.py</a></li>
+            <li><a href="code/cassini_curve.py">cassini_curve.py</a></li>
+            <li><a href="code/local_vs_global.py">local_vs_global.py</a></li>
+            <li><a href="code/nonlinear_solvers.py">nonlinear_solvers.py</a></li>
+            <li><a href="code/pitchfork_continuation.py">pitchfork_continuation.py</a></li>
+            <li><a href="code/pitchfork_initialization.py">pitchfork_initialization.py</a></li>
+            <li><a href="code/pseudo_arclength.py">pseudo_arclength.py</a></li>
+            <li><a href="code/solve_static_optimization.py">solve_static_optimization.py</a></li>
+            <li><a href="code/static_optimization.py">static_optimization.py</a></li>
+            <li><a href="code/two_state_continuation.py">two_state_continuation.py</a></li>
+            <li><a href="code/two_state_dist_continuation.py">two_state_dist_continuation.py</a></li>
+        </ul>
+
+        <h3>Boundary-value problems (BVP)</h3>
+
+        <ul class="source-list">
+            <li><a href="code/bvp/bvp_collocation.py">bvp_collocation.py</a></li>
+            <li><a href="code/bvp/bvp_continuation.py">bvp_continuation.py</a></li>
+            <li><a href="code/bvp/collocation_example.py">collocation_example.py</a></li>
+            <li><a href="code/bvp/finite_differences.py">finite_differences.py</a></li>
+            <li><a href="code/bvp/hermite_approximation.py">hermite_approximation.py</a></li>
+            <li><a href="code/bvp/mesh.py">mesh.py</a></li>
+            <li><a href="code/bvp/mesh_adaptation.py">mesh_adaptation.py</a></li>
+            <li><a href="code/bvp/newton_corrector.py">newton_corrector.py</a></li>
+            <li><a href="code/bvp/nonlinear_bvp.py">nonlinear_bvp.py</a></li>
+            <li><a href="code/bvp/nonlinear_two_arc_bvp.py">nonlinear_two_arc_bvp.py</a></li>
+            <li><a href="code/bvp/ocp_ex2_model.py">ocp_ex2_model.py</a></li>
+            <li><a href="code/bvp/run_nonlinear_bvp.py">run_nonlinear_bvp.py</a></li>
+            <li><a href="code/bvp/run_nonlinear_two_arc_bvp.py">run_nonlinear_two_arc_bvp.py</a></li>
+            <li><a href="code/bvp/run_ocp_ex2_model.py">run_ocp_ex2_model.py</a></li>
+        </ul>
+
+        <p class="note">
+            To run the Python examples, download the relevant source files
+            and use a local Python environment with the required packages
+            installed. GitHub Pages hosts the files but does not execute
+            Python code.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Padua 2026 – Lecture materials on numerical continuation and bifurcation analysis.</p>
+</footer>
+
+</body>
+</html>
